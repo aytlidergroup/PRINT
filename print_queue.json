@@ -97,5 +97,14 @@
     "lot_number": "47",
     "copies": 2,
     "status": "PRINTED"
+  },
+  {
+    "id": 1796636093596,
+    "name": "MİC VITA PT DL İBO",
+    "mfg_date": "07.12.2026",
+    "exp_date": "07.12.2027",
+    "lot_number": "49",
+    "copies": 3,
+    "status": "PENDING"
   }
 ]
